@@ -1,7 +1,7 @@
 # Projektarbete - E-wallet
 
-![e-wallet-working](https://user-images.githubusercontent.com/33270258/157298561-650ff8b1-8839-4ebd-8598-c6e0ab042390.PNG)
-
+<img width="1917" height="887" alt="cards" src="https://github.com/user-attachments/assets/c45c680b-9901-41ff-8fb5-be31168bd899" />
+<img width="1913" height="886" alt="add-card" src="https://github.com/user-attachments/assets/7fbce59f-8ad6-478e-9fe2-ce5b18e4f3aa" />
 
 Beskrivning: Du ska skapa en applikation där användaren kan hantera olika betalkort. Användaren ska kunna ha upp till max 4 kort, och måste alltid minst ha ett kort i sin e-wallet. Tekniker du ska använda i denna app är följande:
 
